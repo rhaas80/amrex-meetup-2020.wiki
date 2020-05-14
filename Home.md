@@ -1,0 +1,60 @@
+# (Potential) Participants
+
+- David Radice
+- Erik Schnetter
+- Philipp Mösta
+- Roland Haas
+- Steve Brandt
+- Adam Peterson
+- Ann Almgren
+- Don Wilcox
+
+# Topics to discuss
+
+* re-visit relativistic hydro code, including staggered grids
+   * Maxwell code
+   * GR-RMHD code
+   * might be worked on by PhD student of Philipp's
+* update / test parfiles and thorns 
+* make sure to test them / prune them
+
+
+# Remote connection
+
+We are using Zoom to allow remote participation. Please use https://psu.zoom.com/j/469601441 to connect.
+
+# Schedule
+
+June 1st - 3rd
+
+| start |  end  |    time zone    |
+|-------|-------|-----------------|
+| 17:00 | 21:00 | Central EU time |
+|  11am |   3pm | Eastern US time |
+|  10am |   2pm | Central US time |
+|   8am |  12pm | Pacific time    |
+
+## Monday (all times Eastern US times)
+
+- 10:00 - 10:30: CarpetX status
+- 10:30 - 11:30: projects
+  - Maxwell code
+  - GR-RMHD code
+- 11:30 - 12:30 GPU efforts
+- 12:30 Lunch
+- 13:00 - 15:00 work
+
+## Tuesday
+
+- 10:00 - 10:30: status update
+- 10:30 - 15:00: work
+
+## Tuesday
+
+- 10:00 - 10:30: status update
+- 10:30 - 14:00: work
+- 14:00 - 15:00: summary of results, future plans
+
+# Ideas
+
+## Discussion Summary
