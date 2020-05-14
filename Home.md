@@ -41,15 +41,16 @@ June 1st - 3rd
   - Maxwell code
   - GR-RMHD code
 - 11:30 - 12:30 GPU efforts
-- 12:30 Lunch
-- 13:00 - 15:00 work
+- 12:30 - 13:30 Lunch
+- 13:30 - 10:00 AMReX GR code
+- 14:00 - 15:00 work
 
 ## Tuesday
 
 - 10:00 - 10:30: status update
 - 10:30 - 15:00: work
 
-## Tuesday
+## Wednesday
 
 - 10:00 - 10:30: status update
 - 10:30 - 14:00: work
