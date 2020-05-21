@@ -3,7 +3,7 @@
 - Adam Peterson
 - Ann Almgren
 - Don Wilcox
-- Erik Schnetter
+- Erik Schnetter (confirmed)
 - David Radice
 - Philipp Mösta
 - Roland Haas (confirmed)
