@@ -42,7 +42,7 @@ June 1st - 3rd
   - GR-RMHD code
 - 11:30 - 12:30 GPU efforts
 - 12:30 - 13:30 Lunch
-- 13:30 - 10:00 AMReX GR code
+- 13:30 - 14:00 AMReX GR code
 - 14:00 - 15:00 work
 
 ## Tuesday
