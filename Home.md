@@ -1,10 +1,10 @@
 # (Potential) Participants
 
-- David Radice
 - Erik Schnetter
 - Philipp Mösta
 - Roland Haas
 - Steve Brandt
+- Sam Cupp
 - Adam Peterson
 - Ann Almgren
 - Don Wilcox
