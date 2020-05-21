@@ -45,6 +45,7 @@ June 1st - 3rd
 - 10:30 - 11:30: projects
   - Maxwell code
   - GR-RMHD code
+  - THCX?
 - 11:30 - 12:30 GPU efforts
 - 12:30 - 13:30 Lunch
 - 13:30 - 14:00 AMReX GR code
