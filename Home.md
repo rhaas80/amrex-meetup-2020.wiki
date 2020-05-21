@@ -1,13 +1,14 @@
 # (Potential) Participants
 
-- Erik Schnetter
-- Philipp Mösta
-- Roland Haas
-- Steve Brandt
-- Sam Cupp
 - Adam Peterson
 - Ann Almgren
 - Don Wilcox
+- Erik Schnetter
+- David Radice
+- Philipp Mösta
+- Roland Haas (confirmed)
+- Steve Brandt
+- Sam Cupp (confirmed)
 
 # Topics to discuss
 
