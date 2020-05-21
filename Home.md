@@ -15,10 +15,14 @@
 * re-visit relativistic hydro code, including staggered grids
    * Maxwell code
    * GR-RMHD code
+   * port THC to CarpetX, has few entry point to code from schedule
    * might be worked on by PhD student of Philipp's
 * update / test parfiles and thorns 
 * make sure to test them / prune them
 
+# Projects
+
+* write a hydro code with CarpetX
 
 # Remote connection
 
