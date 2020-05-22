@@ -11,6 +11,19 @@
 - Sam Cupp (confirmed)
 - Soham Mukherjee (confirmed)
 
+# Preparation before workshop
+
+- download and compile cactusamrex code if intending to contribute to it
+  - instructions can be gleaned from azure-pipelines.yaml file and and Dockerfile
+- run at least one sample simulation using the XXX thorn / parfile / setup
+
+## specific TODOs before workshop
+
+- Roland to re-visit BaikalX code
+- David to upload slides for THC presentation
+- Adam if possible to upload slides for GR code presentation (if any)
+- Erik to point to an XXX thorn / parfile / setup
+
 # Topics to discuss
 
 * re-visit relativistic hydro code, including staggered grids
