@@ -4,7 +4,7 @@
 - Ann Almgren
 - Don Wilcox
 - Erik Schnetter (confirmed)
-- David Radice
+- David Radice (confirmed, part time)
 - Philipp Mösta
 - Roland Haas (confirmed)
 - Steve Brandt
