@@ -30,7 +30,7 @@ We are using Zoom to allow remote participation. Please use https://psu.zoom.com
 
 # Schedule
 
-June 1st - 3rd
+June 1st - 3rd (Mon - Wed)
 
 | start |  end  |    time zone    |
 |-------|-------|-----------------|
