@@ -1,15 +1,15 @@
 # (Potential) Participants
 
-- Adam Peterson
+- Adam Peterson (confirmed)
 - Ann Almgren
-- Don Wilcox
+- Don Wilcox (confirmed)
 - Erik Schnetter (confirmed)
 - David Radice (confirmed, part time)
 - Philipp Mösta
 - Roland Haas (confirmed)
 - Steve Brandt
 - Sam Cupp (confirmed)
-- Soham Mukherjee
+- Soham Mukherjee (confirmed)
 
 # Topics to discuss
 
