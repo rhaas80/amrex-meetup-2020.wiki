@@ -9,6 +9,7 @@
 - Roland Haas (confirmed)
 - Steve Brandt
 - Sam Cupp (confirmed)
+- Soham Mukherjee
 
 # Topics to discuss
 
