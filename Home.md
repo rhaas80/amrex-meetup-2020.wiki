@@ -35,9 +35,9 @@ June 1st - 3rd
 | start |  end  |    time zone    |
 |-------|-------|-----------------|
 | 17:00 | 21:00 | Central EU time |
-|  11am |   3pm | Eastern US time |
-|  10am |   2pm | Central US time |
-|   8am |  12pm | Pacific time    |
+| 11:00 | 15:00 | Eastern US time |
+| 10:00 | 14:00 | Central US time |
+|  8:00 | 12:00 | Pacific time    |
 
 ## Monday (all times Eastern US times)
 
