@@ -42,10 +42,10 @@ June 1st - 3rd (Mon - Wed)
 ## Monday (all times Eastern US times)
 
 - 10:00 - 10:30: CarpetX status
-- 10:30 - 11:30: projects
+- 10:30 - 11:00: THC
+- 11:00 - 11:30: projects
   - Maxwell code
   - GR-RMHD code
-  - THCX?
 - 11:30 - 12:30 GPU efforts
 - 12:30 - 13:30 Lunch
 - 13:30 - 14:00 AMReX GR code
