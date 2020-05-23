@@ -2,14 +2,14 @@
 
 - Adam Peterson (confirmed)
 - Ann Almgren
+- David Radice (confirmed, part time)
 - Don Wilcox (confirmed)
 - Erik Schnetter (confirmed)
-- David Radice (confirmed, part time)
 - Philipp Mösta
 - Roland Haas (confirmed)
-- Steve Brandt
 - Sam Cupp (confirmed)
 - Soham Mukherjee (confirmed)
+- Steve Brandt
 
 # Preparation before workshop
 
