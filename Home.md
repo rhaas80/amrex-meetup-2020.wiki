@@ -9,7 +9,7 @@
 - Roland Haas (confirmed)
 - Sam Cupp (confirmed)
 - Soham Mukherjee (confirmed)
-- Steve Brandt
+- Steve Brandt (confirmed)
 
 # Preparation before workshop
 
