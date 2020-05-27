@@ -56,7 +56,7 @@ June 1st - 3rd (Mon - Wed)
 ## Monday (all times Eastern US times)
 
 - 10:00 - 10:30: CarpetX status
-- 10:30 - 11:00: THC
+- 10:30 - 11:00: [THC](https://github.com/rhaas80/amrex-meetup-2020/blob/master/THC_Overview.pdf)
 - 11:00 - 11:30: projects
   - Maxwell code
   - GR-RMHD code
