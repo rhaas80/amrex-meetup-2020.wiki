@@ -6,10 +6,11 @@
 - Don Wilcox (confirmed)
 - Erik Schnetter (confirmed)
 - Philipp Mösta
-- Roland Haas (confirmed)
+- [Roland Haas](https://www.ncsa.illinois.edu/~rhaas) (confirmed). Interested in: Cactus interface, Baikal code bindings, user-friendly interface to CarpetX
 - Sam Cupp (confirmed)
 - Soham Mukherjee (confirmed)
 - Steve Brandt (confirmed)
+- Vassili Mewes (confirmed)
 
 # Preparation before workshop
 
