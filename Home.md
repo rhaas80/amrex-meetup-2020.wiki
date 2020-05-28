@@ -15,6 +15,7 @@
 
 - download and compile cactusamrex code from https://bitbucket.org/eschnett/cactusamrex/ if intending to contribute to it
   - instructions can be gleaned from `azure-pipelines/Dockerfile` and `azure-pipelines.yml`. (note that there is another Dockerfile `docker/Dockerfile` that is untested.)
+  - we are using amrex 20.05 as dependency. It is likely that amrex 20.06 will be released during the workshop; we will not yet upgrade.
 - run at least one sample simulation using the XXX thorn / parfile / setup
 - [![Slack](https://cdn.brandfolder.io/5H442O3W/as/pl546j-7le8zk-5guop3/Slack_RGB.png?width=75&height=31)](https://amrex.slack.com/archives/CPQGEELV6) most likely
 
