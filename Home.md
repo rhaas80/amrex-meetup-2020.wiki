@@ -1,16 +1,15 @@
 # (Potential) Participants
 
-- Adam Peterson (confirmed)
-- Ann Almgren
-- David Radice (confirmed, part time)
-- Don Wilcox (confirmed)
-- [Erik Schnetter](http://perimeterinstitute.ca/personal/eschnetter/) (confirmed). Interested in: High efficiency and scalability, novel discretization methods for the Einstein equations (e.g. based on staggered grids)
-- Philipp Mösta (confirmed)
-- [Roland Haas](https://www.ncsa.illinois.edu/~rhaas) (confirmed). Interested in: Cactus interface, Baikal code bindings, user-friendly interface to CarpetX
-- Sam Cupp (confirmed)
-- Soham Mukherjee (confirmed)
-- Steve Brandt (confirmed)
-- Vassili Mewes (confirmed)
+- Adam Peterson
+- David Radice (art time)
+- Don Wilcox
+- [Erik Schnetter](http://perimeterinstitute.ca/personal/eschnetter/). Interested in: High efficiency and scalability, novel discretization methods for the Einstein equations (e.g. based on staggered grids)
+- Philipp Mösta
+- [Roland Haas](https://www.ncsa.illinois.edu/~rhaas). Interested in: Cactus interface, Baikal code bindings, user-friendly interface to CarpetX
+- Sam Cupp
+- Soham Mukherjee
+- Steve Brandt
+- Vassili Mewes
 
 # Preparation before workshop
 
