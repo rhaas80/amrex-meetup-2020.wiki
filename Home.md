@@ -5,7 +5,7 @@
 - David Radice (confirmed, part time)
 - Don Wilcox (confirmed)
 - [Erik Schnetter](http://perimeterinstitute.ca/personal/eschnetter/) (confirmed). Interested in: High efficiency and scalability, novel discretization methods for the Einstein equations (e.g. based on staggered grids)
-- Philipp Mösta
+- Philipp Mösta (confirmed)
 - [Roland Haas](https://www.ncsa.illinois.edu/~rhaas) (confirmed). Interested in: Cactus interface, Baikal code bindings, user-friendly interface to CarpetX
 - Sam Cupp (confirmed)
 - Soham Mukherjee (confirmed)
