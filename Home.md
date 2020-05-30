@@ -56,7 +56,7 @@ June 1st - 3rd (Mon - Wed)
 | 10:00 | 14:00 | Central US time |
 |  8:00 | 12:00 | Pacific time    |
 
-## Monday (all times Eastern US times)
+## Monday (all times Central US times)
 
 - 10:00 - 10:30: CarpetX status
 - 10:30 - 11:00: [THC](https://github.com/rhaas80/amrex-meetup-2020/blob/master/THC_Overview.pdf)
