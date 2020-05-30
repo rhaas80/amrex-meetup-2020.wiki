@@ -23,9 +23,6 @@
 ## specific TODOs before workshop
 
 - Roland to re-visit BaikalX code
-- David to upload slides for THC presentation
-- Adam if possible to upload slides for GR code presentation (if any)
-- Erik to point to an XXX thorn / parfile / setup
 
 # Topics to discuss
 
