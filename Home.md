@@ -1,7 +1,7 @@
 # (Potential) Participants
 
 - Adam Peterson
-- David Radice (art time)
+- [David Radice](http://personal.psu.edu/~dur566/). Interested in: Porting WhiskyTHC to CarpetX & implementing new physics into the code (resistive MHD, radiation transport).
 - Don Wilcox
 - [Erik Schnetter](http://perimeterinstitute.ca/personal/eschnetter/). Interested in: High efficiency and scalability, novel discretization methods for the Einstein equations (e.g. based on staggered grids)
 - Philipp Mösta
