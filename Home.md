@@ -1,6 +1,6 @@
 # Participants
 
-- [Adam Peterson](https://ccse.lbl.gov/people/apeterson/index.html). Interested in GR(MHD) code generation, and ETK/AMReX interfacing.
+- [Adam Peterson](https://ccse.lbl.gov/people/apeterson/index.html). Interested in GR(MHD) code generation, and [ETK/AMReX](https://github.com/rhaas80/amrex-meetup-2020/blob/master/alphaSpiral3.mp4) interfacing.
 - [David Radice](http://personal.psu.edu/~dur566/). Interested in: Porting WhiskyTHC to CarpetX & implementing new physics into the code (resistive MHD, radiation transport).
 - Don Wilcox
 - [Erik Schnetter](http://perimeterinstitute.ca/personal/eschnetter/). Interested in: High efficiency and scalability, novel discretization methods for the Einstein equations (e.g. based on staggered grids)
