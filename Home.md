@@ -1,4 +1,4 @@
-# (Potential) Participants
+# Participants
 
 - Adam Peterson
 - [David Radice](http://personal.psu.edu/~dur566/). Interested in: Porting WhiskyTHC to CarpetX & implementing new physics into the code (resistive MHD, radiation transport).
