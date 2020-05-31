@@ -20,10 +20,6 @@
 - Run at least one sample simulation using the `WaveToyCarpetX` thorn and its `planewave.par` parameter file
 - [![Slack](https://cdn.brandfolder.io/5H442O3W/as/pl546j-7le8zk-5guop3/Slack_RGB.png?width=75&height=31)](https://amrex.slack.com/archives/CPQGEELV6) most likely
 
-## specific TODOs before workshop
-
-- Roland to re-visit BaikalX code
-
 # Topics to discuss
 
 * re-visit relativistic hydro code, including staggered grids
@@ -31,6 +27,7 @@
    * GR-RMHD code
    * port THC to CarpetX, has few entry point to code from schedule
    * might be worked on by PhD student of Philipp's
+   * BaikalX and code generation. [Lapse for QC0](https://github.com/rhaas80/amrex-meetup-2020/raw/master/baikalx_c4e9dfe_qc0_lapse.mp4)
 * update / test parfiles and thorns 
 * make sure to test them / prune them
 
