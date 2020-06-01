@@ -35,3 +35,12 @@ David asked about changes required to port a code to CarpetX
 
 ## THC
 David presented the design ideas behind THC.
+* aims to separate physics and infrastructure
+* based on design ideas of CLAWPACK
+* had some discussion about what may need to be changed to hook into CarpetX
+* has some support for DG methods
+** flat space only
+** no shocks
+** everything stored as Cactus grid function, grouping of data points into DG cells using "chunking" in Carpet
+** uses Llama like mulitpatch for DG cells
+** amr operators already present, only fluxes are communicated
