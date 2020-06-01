@@ -1,6 +1,6 @@
 # Participants
 
-- [Adam Peterson](https://ccse.lbl.gov/people/apeterson/index.html). Interested in GR(MHD) code generation, and ETK/AMReX interfacing. [Example of lapse](https://github.com/rhaas80/amrex-meetup-2020/blob/master/alphaSpiral3.mp4).
+- [Adam Peterson](https://ccse.lbl.gov/people/apeterson/index.html). Interested in GR(MHD) code generation, and ETK/AMReX interfacing. [Example of lapse](https://github.com/rhaas80/amrex-meetup-2020/raw/master/alphaSpiral3.mp4).
 - [David Radice](http://personal.psu.edu/~dur566/). Interested in: Porting WhiskyTHC to CarpetX & implementing new physics into the code (resistive MHD, radiation transport).
 - Don Wilcox
 - [Erik Schnetter](http://perimeterinstitute.ca/personal/eschnetter/). Interested in: High efficiency and scalability, novel discretization methods for the Einstein equations (e.g. based on staggered grids)
@@ -52,8 +52,8 @@ June 1st - 3rd (Mon - Wed)
 
 ## Monday (all times Central US times)
 
-- 10:00 - 10:30: [CarpetX](https://github.com/rhaas80/amrex-meetup-2020/blob/master/CarpetX.pdf)
-- 10:30 - 11:00: [THC](https://github.com/rhaas80/amrex-meetup-2020/blob/master/THC_Overview.pdf)
+- 10:00 - 10:30: [CarpetX](https://github.com/rhaas80/amrex-meetup-2020/raw/master/CarpetX.pdf)
+- 10:30 - 11:00: [THC](https://github.com/rhaas80/amrex-meetup-2020/raw/master/THC_Overview.pdf)
 - 11:00 - 11:30: projects
   - Maxwell code
   - GR-RMHD code
