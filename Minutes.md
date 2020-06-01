@@ -52,3 +52,22 @@ David presented the design ideas behind THC.
   * conservatives are not done by a code David knows about
   * best would be do use characteristic variables, however doing is expensive
   * done in some versions of THC but not in FV code at this point
+
+## projects
+* not directly implement the full thing in workshop
+  * think about what is needed, at infrastructure level
+  * toy code to test this
+  * what to do, what not to do eg for staggered variables
+* Elias looked at bit at staggered grid functions in the code, there does not seem to be something modern
+  * would be good for MHD code
+  * Erik has AMR some staggered ops for this in CarpetX (not yet AMReX)
+  * no divergence preserving operators, eg Kiuchi's (?) work
+    * required eg when creating new fine grids. Simple for linear order interpolation orders, for higher orders one needs Whitney (?) forms
+    * some AMReX codes use E and B fields (eg CASTRO and WarpX) where B field has its own grid. Likely just second order. TODO:to follow up on this.
+  * Vassili used A-field formulation successfully
+    * staggered A-field (on a single mesh) is equivalent to staggered B-field scheme, hard to do in spherical grid though
+    * filtering (to reduce CFL condition effect) is more difficult in A-field in the theta direction
+    * can more easily extend centered scheme to higher order
+  * Elias looked at differences between cell-centered A-field (and dissipation) and edge-centered A-field as in IllinoisGRMHD and found that this affects energy conservation. Does not handle refluxing of magnetic flux at mesh refinement correctly without extra effort though.
+  * David (without advocating the scheme) says that for cell centered A-field schemes one can slope limit 2nd derivatives that may get around need for dissipation, [paper](https://arxiv.org/pdf/1007.2606.pdf)
+  * would need to check what support is present in ARMeX infrastructure, in particular what order is required (beyond 2nd order is hard)
