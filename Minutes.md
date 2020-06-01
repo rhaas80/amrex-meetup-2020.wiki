@@ -97,3 +97,12 @@ In CASTRO:
 * if temps (eg derivatives needed) create temporary FABs in mfiter loop
 * have special code to keep temporaries in scope for GPU
 * if temporaries are used only for a single thread, one still needs to worry due to using unified memory and having a single unified memory arena
+
+## AMReX GR
+Adam presented the code generator framework that he developed and showed results for the qc0 binary inspiral.
+
+* somewhat inspired / using NRPy+ but separate code
+* developed solver for initial data, using same code generator to generate expressions, currently using a relaxation method
+* code is currently developed for CPU but should work on GPU
+* lower level interface (CUDA launch etc) are not normally exposed
+* parallel_for is the place where CUDA kernel launch happens, so is a couple of ms
