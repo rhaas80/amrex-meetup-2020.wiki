@@ -6,7 +6,7 @@
 - [Erik Schnetter](http://perimeterinstitute.ca/personal/eschnetter/). Interested in: High efficiency and scalability, novel discretization methods for the Einstein equations (e.g. based on staggered grids)
 - Philipp Mösta Interested in: CarpetX & GPUs. implementing new physics into the code (resistive MHD, radiation transport).
 - [Roland Haas](https://www.ncsa.illinois.edu/~rhaas). Interested in: Cactus interface, Baikal code bindings, user-friendly interface to CarpetX
-- Sam Cupp
+- [Sam Cupp](https://www.linkedin.com/in/scupp/). Interested in: ETK and Cactus interface, whatever Steve tells me to do.
 - Soham Mukherjee
 - Steve Brandt
 - [Vassili Mewes](https://www.olcf.ornl.gov/directory/staff-member/vassilios-mewes/). Interested in: CarpetX and GPUs for spherical coordinates. 
