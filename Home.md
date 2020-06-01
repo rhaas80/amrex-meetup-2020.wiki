@@ -9,7 +9,7 @@
 - Sam Cupp
 - Soham Mukherjee
 - Steve Brandt
-- Vassili Mewes
+- [Vassili Mewes](https://www.olcf.ornl.gov/directory/staff-member/vassilios-mewes/). Interested in: CarpetX and GPU's for spherical coordinates. 
 
 # Preparation before workshop
 
