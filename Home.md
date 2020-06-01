@@ -56,7 +56,7 @@ June 1st - 3rd (Mon - Wed)
 - 10:30 - 11:00: [THC](https://github.com/rhaas80/amrex-meetup-2020/raw/master/THC_Overview.pdf)
 - 11:00 - 11:30: projects
   - Maxwell code
-  - GR-RMHD code
+  - GRMHD code
 - 11:30 - 12:30 GPU efforts
 - 12:30 - 13:30 Lunch
 - 13:30 - 14:00 [AMReX GR code](https://github.com/rhaas80/amrex-meetup-2020/raw/master/CodeGen.pptx)
