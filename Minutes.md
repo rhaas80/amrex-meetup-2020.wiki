@@ -82,3 +82,11 @@ David presented the design ideas behind THC.
     * Elias mentioned group that claims there method is as good as a hyperbolic system
     * depends one timestep, different between compressible and incompressible fluid
     * Erik reports estimate 10s of % for elliptic solve, if not done every step (and assuming ~6 evaluations for solve)
+
+## GPU efforts
+Philipp presented GPU efforts
+
+* started with OpenMP offload
+* better strategies? Kokkos?
+* how does one interact with AMReX? Philipp with contact ExaStar collaboration.
+* no know how well done GPU support is in AMReX is right now
