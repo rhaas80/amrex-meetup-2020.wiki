@@ -4,7 +4,7 @@
 - [David Radice](http://personal.psu.edu/~dur566/). Interested in: Porting WhiskyTHC to CarpetX & implementing new physics into the code (resistive MHD, radiation transport).
 - Don Wilcox
 - [Erik Schnetter](http://perimeterinstitute.ca/personal/eschnetter/). Interested in: High efficiency and scalability, novel discretization methods for the Einstein equations (e.g. based on staggered grids)
-- Philipp Mösta
+- Philipp Mösta Interested in: CarpetX & GPUs. implementing new physics into the code (resistive MHD, radiation transport).
 - [Roland Haas](https://www.ncsa.illinois.edu/~rhaas). Interested in: Cactus interface, Baikal code bindings, user-friendly interface to CarpetX
 - Sam Cupp
 - Soham Mukherjee
