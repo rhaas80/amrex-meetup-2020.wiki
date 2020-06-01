@@ -54,11 +54,11 @@ June 1st - 3rd (Mon - Wed)
 
 - 10:00 - 10:30: [CarpetX](https://github.com/rhaas80/amrex-meetup-2020/raw/master/CarpetX.pdf)
 - 10:30 - 11:00: [THC](https://github.com/rhaas80/amrex-meetup-2020/raw/master/THC_Overview.pdf)
-- 11:00 - 11:30: projects
+- 11:00 - 11:45: projects
   - Maxwell code
   - GRMHD code
-- 11:30 - 12:30 GPU efforts
-- 12:30 - 13:30 Lunch
+- 11:45 - 12:30 Lunch
+- 12:30 - 13:30 GPU efforts
 - 13:30 - 14:00 [AMReX GR code](https://github.com/rhaas80/amrex-meetup-2020/raw/master/CodeGen.pptx)
 - 14:00 - 15:00 work
 
