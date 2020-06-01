@@ -71,3 +71,14 @@ David presented the design ideas behind THC.
   * Elias looked at differences between cell-centered A-field (and dissipation) and edge-centered A-field as in IllinoisGRMHD and found that this affects energy conservation. Does not handle refluxing of magnetic flux at mesh refinement correctly without extra effort though.
   * David (without advocating the scheme) says that for cell centered A-field schemes one can slope limit 2nd derivatives that may get around need for dissipation, [paper](https://arxiv.org/pdf/1007.2606.pdf)
   * would need to check what support is present in ARMeX infrastructure, in particular what order is required (beyond 2nd order is hard)
+    * implementing schemes using a good test code that checks the properties of the operator
+    * existing operators by Balsara (?) are complex already
+    * 2nd order operators would already be a good start, given the presence of shocks, noise on the grid and usually better stability for lower order schemes. For studying turbulence things would be different.
+  * divergence cleaning
+    * Elias has a divergence cleaning code working that keeps the cleaning field as part of the fluxes (splits characteristic speeds, trivial for SR harder for GR) and works for BNS merger simulation
+    * projection to tetrad (SR) does not seem to help for cleaning
+  * projecting out divergence seems to work for incompressible fluid
+    * requires elliptic solver for projection
+    * Elias mentioned group that claims there method is as good as a hyperbolic system
+    * depends one timestep, different between compressible and incompressible fluid
+    * Erik reports estimate 10s of % for elliptic solve, if not done every step (and assuming ~6 evaluations for solve)
