@@ -48,3 +48,7 @@ David presented the design ideas behind THC.
   * handled via Driver
   * store fluxes for Refluxing thorn to update the cells
   * with DG could synchronize only fluxed, for FV one needs to variables in the ghost zones (if going beyond 1st order)
+* Vassili asked about what to best reconstruct
+  * conservatives are not done by a code David knows about
+  * best would be do use characteristic variables, however doing is expensive
+  * done in some versions of THC but not in FV code at this point
