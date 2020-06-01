@@ -39,8 +39,12 @@ David presented the design ideas behind THC.
 * based on design ideas of CLAWPACK
 * had some discussion about what may need to be changed to hook into CarpetX
 * has some support for DG methods
-** flat space only
-** no shocks
-** everything stored as Cactus grid function, grouping of data points into DG cells using "chunking" in Carpet
-** uses Llama like mulitpatch for DG cells
-** amr operators already present, only fluxes are communicated
+  * flat space only
+  * no shocks
+  * everything stored as Cactus grid function, grouping of data points into DG cells using "chunking" in Carpet
+  * uses Llama like mulitpatch for DG cells
+  * amr operators already present, only fluxes are communicated
+* subcycling in time:
+  * handled via Driver
+  * store fluxes for Refluxing thorn to update the cells
+  * with DG could synchronize only fluxed, for FV one needs to variables in the ghost zones (if going beyond 1st order)
