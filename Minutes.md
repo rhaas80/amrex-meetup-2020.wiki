@@ -5,6 +5,28 @@
 * use our own Silo format due to BoxLib3d output creating too many files
 * Elias is using Chombo-like HDF5 for which there was a pull request at one point
 
+### porting issues
+David asked about changes required to port a code to CarpetX
+* needs READS / WRITES
+* scheduled functions are multi-threaded and tiled, so code must be thread safe
+** get extra "thread-ghosts" information
+** must not write twice to same tile (with ghosts) assuming first write is visible in second write
+* memory layout of vertex / cell centered is different
+* currently default to cell centered grids, will likely change (Roland)
+* currently most things re-implemented, but will add more backwards compatibility
+* currently has its own boundary implementation
+** periodic (via AMReX)
+** reflection
+** "evolution type" in RHS
+** request to add support for 90degree, 180degree, slab-like for spherical coordinates
+* thorns of interest
+** AHFinderDirect: could be ported, have our own
+** QuasiLocalMeasures: no port yet, uses grid arrays which are not yet supported
+* goals of workshop: 
+** find out what is missing
+** find out where we did things differently
+
+
 ### currently implemented
 * non-rel hydro
 * wave equation
