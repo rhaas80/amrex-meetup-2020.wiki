@@ -37,7 +37,7 @@
 
 # Remote connection
 
-We are using Zoom to allow remote participation. Please use https://psu.zoom.com/j/469601441 to connect.
+We are using Zoom to allow remote participation. Please use https://psu.zoom.us/j/469601441?pwd=K1A3VDZldE8za3AxMmw4RlhDaWZVQT09 to connect.
 
 # Schedule
 
