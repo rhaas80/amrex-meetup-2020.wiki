@@ -24,7 +24,7 @@
 
 * re-visit relativistic hydro code, including staggered grids
    * Maxwell code
-   * GR-RMHD code
+   * GRMHD code
    * port THC to CarpetX, has few entry point to code from schedule
    * might be worked on by PhD student of Philipp's
    * BaikalX and code generation. [Lapse for QC0](https://github.com/rhaas80/amrex-meetup-2020/raw/master/baikalx_c4e9dfe_qc0_lapse.mp4)
