@@ -90,3 +90,10 @@ Philipp presented GPU efforts
 * better strategies? Kokkos?
 * how does one interact with AMReX? Philipp with contact ExaStar collaboration.
 * no know how well done GPU support is in AMReX is right now
+* beyond just getting faster results, since ExaScale systems will use GPUs, not having GPU support will mean not getting any time
+
+In CASTRO:
+* easy if now temporaries needed
+* if temps (eg derivatives needed) create temporary FABs in mfiter loop
+* have special code to keep temporaries in scope for GPU
+* if temporaries are used only for a single thread, one still needs to worry due to using unified memory and having a single unified memory arena
