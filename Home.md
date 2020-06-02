@@ -10,7 +10,7 @@
   - will spy on GPU work
 - [Sam Cupp](https://www.linkedin.com/in/scupp/). Interested in: ETK and Cactus interface, whatever Steve tells me to do.
 - Soham Mukherjee. Interested in: CarpetX (developing/testing higher-order restriction/prolongation operators.)
-- Steve Brandt
+- [Steve Brandt](http://cct.lsu.edu/~sbrandt/). Interested in AMReX, NRPy+, GPUs, and the Gateway/Portal.
 - [Vassili Mewes](https://www.olcf.ornl.gov/directory/staff-member/vassilios-mewes/). Interested in: CarpetX and GPUs for spherical coordinates. 
 
 # Preparation before workshop
