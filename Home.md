@@ -9,7 +9,7 @@
   - will work on making it possible to write single code base to work with CarpetX and regular Cactus, possibly port WeylScal4 code
   - will spy on GPU work
 - [Sam Cupp](https://www.linkedin.com/in/scupp/). Interested in: ETK and Cactus interface, whatever Steve tells me to do.
-- Soham Mukherjee
+- Soham Mukherjee. Interested in: CarpetX (developing/testing higher-order restriction/prolongation operators.)
 - Steve Brandt
 - [Vassili Mewes](https://www.olcf.ornl.gov/directory/staff-member/vassilios-mewes/). Interested in: CarpetX and GPUs for spherical coordinates. 
 
