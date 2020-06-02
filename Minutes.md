@@ -1,5 +1,32 @@
 # Minutes
 
+## Plans for day 2
+* Vassili looked into into spherical coordinates and derefinement in AMReX
+  * will need help with AMReX infrastructure
+  * AMReX structured block MR, not eg octree based
+  * Erik, Vassili, Weiqun chatted about this in the "general" AMReX chat
+* Erik looked into slab-like code for boundary conditions
+  * might work today on sub-cycling in time if there is interest
+  * Roland would be interested
+* Adam cleaned up code generator, finished larger run on Cori
+  * will continue to work on code generator
+  * will put link to to repo into chat
+* Don compiled and ran AMReX-GR code for cori GPU test cluster
+  * compiled out of the box
+  * seems to produce almost identical answers (roundoff after 5 steps)
+  * will do more detailed profiling and scaling tests today, very rough speedup number is 5x faster
+* Soham will look at restriction and prolongation operators from paper from yesterday (Balsara type?)
+  * looking at higher order prolongation ops and divergence and curl preserving ops in paper
+  * Erik and Soham discussed some of the properties of the operators
+* Elias is working on restriction / prolongation operations
+  * had some discussion about benefit of having cell centered "sample" values compared to cell centered "volume average" values
+  * would avoid some interpolation from corners (vertices) to cell-interface-centeres
+  * might want a generic like interpolation routine that is consistent among all types of centerings and types of variables
+* Philipp familiarized himself with parallel_for construct, started compiling things on laptop and summit
+  * working on getting AMReX to compile
+  * how much fine control is required in loop constructs to use GPUs efficiently
+  * 
+
 ## CarpetX
 * Erik gave overview of CarpetX design, what driver is, choices done
 * use our own Silo format due to BoxLib3d output creating too many files
