@@ -37,10 +37,6 @@
 
 * write a hydro code with CarpetX
 
-# Remote connection
-
-We are using Zoom to allow remote participation. Please use https://psu.zoom.us/j/469601441?pwd=K1A3VDZldE8za3AxMmw4RlhDaWZVQT09 to connect.
-
 # Schedule
 
 June 1st - 3rd (Mon - Wed)
